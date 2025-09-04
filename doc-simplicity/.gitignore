@@ -43,3 +43,6 @@ next-env.d.ts
 
 # json
 service_key.json
+
+# clerk configuration (can include secrets)
+/.clerk/
